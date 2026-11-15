@@ -1,7 +1,6 @@
 ---
 const navItems = [
   { label: 'Inicio', href: '#inicio' },
-  { label: 'Gráfica Oficial', href: '#afiche-oficial' },
   { label: 'Los Tres Pilares', href: '#pilares' },
   { label: 'Memoria Histórica', href: '#memoria-historica' },
   { label: 'El Legado Ético', href: '#reconocimiento' },
@@ -10,103 +9,63 @@ const navItems = [
 ];
 ---
 
-<!-- Cintillo Editorial Superior -->
-<div class="bg-navy-950 text-slate-200 text-xs border-b border-navy-800/80">
-  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-col sm:flex-row justify-between items-center gap-2">
-    <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2.5">
-      <span class="inline-flex items-center gap-1.5 bg-gold-500 text-navy-950 font-extrabold px-2.5 py-0.5 rounded text-[11px] uppercase tracking-wider shadow-sm">
-        <svg class="w-3 h-3" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
-        </svg>
-        Día Javier Darío Restrepo
+<!-- Cintillo Institucional Superior Limpio y Sobrio -->
+<div class="bg-navy-950 text-slate-300 text-xs border-b border-navy-800">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row justify-between items-center gap-2">
+    <div class="flex items-center gap-2.5">
+      <span class="inline-flex items-center gap-1.5 bg-gold-500 text-navy-950 font-extrabold px-2.5 py-0.5 rounded text-[11px] uppercase tracking-wider">
+        3 de Diciembre
       </span>
-      <span class="text-slate-300 font-medium tracking-wide">
-        Conmemoración: <strong class="text-white font-semibold">3 de Diciembre de 2026</strong>
+      <span class="text-slate-200 font-medium">
+        Día Javier Darío Restrepo • <strong class="text-gold-400 font-serif italic">«El legado se vive, y se cultiva.»</strong>
       </span>
     </div>
 
-    <div class="flex items-center gap-3 sm:gap-4 text-slate-300 text-[11px] sm:text-xs">
-      <span class="hidden md:inline-flex items-center gap-1.5 text-gold-400 font-serif italic">
-        «El legado se vive, y se cultiva.»
-      </span>
-      <span class="hidden md:inline text-navy-600">|</span>
-      <span class="inline-flex items-center gap-1.5 font-semibold tracking-wider uppercase text-slate-200">
-        <span class="w-2 h-2 rounded-full bg-gold-500 animate-pulse"></span>
-        Sociedad Para Todos • DISNNET Agencia de Prensa
-      </span>
+    <div class="hidden md:flex items-center gap-3 text-[11px] uppercase tracking-widest text-slate-400 font-semibold">
+      <span>Sociedad Para Todos</span>
+      <span class="text-gold-500">•</span>
+      <span>DISNNET Agencia de Prensa</span>
     </div>
   </div>
 </div>
 
-<!-- Cabecera Principal con Identidad Gráfica y Logos Oficiales -->
-<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/90 shadow-sm">
+<!-- Barra de Navegación Principal Limpia y Espaciada -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex justify-between items-center h-20 sm:h-24 gap-4">
-      <!-- Identidad Principal + Logos Institucionales -->
-      <div class="flex items-center gap-3 sm:gap-4 min-w-0">
-        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none shrink-0">
-          <!-- Emblema La Constelación Ética / DISNNET -->
-          <div class="relative w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-navy-900 flex items-center justify-center text-gold-500 shadow-md border border-gold-500/40 group-hover:bg-navy-800 transition-colors">
-            <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" aria-hidden="true">
-              <path
-                d="M16 4L18.8 13.2L28 16L18.8 18.8L16 28L13.2 18.8L4 16L13.2 13.2L16 4Z"
-                fill="#F39200"
-              />
-              <path
-                d="M20 14C25 11.5 30.5 11.8 34 15"
-                stroke="#FAA828"
-                stroke-width="2"
-                stroke-linecap="round"
-              />
-            </svg>
-          </div>
-          <div class="flex flex-col">
-            <span class="font-display font-extrabold text-navy-900 text-base sm:text-xl tracking-tight leading-none">
-              La Constelación Ética
-            </span>
-            <span class="text-[10px] sm:text-xs text-slate-600 font-semibold uppercase tracking-widest mt-1">
-              Galardón Javier Darío Restrepo 2026
-            </span>
-          </div>
-        </a>
-
-        <!-- Separador Vertical -->
-        <div class="hidden md:block h-10 w-px bg-slate-200 mx-1" aria-hidden="true"></div>
-
-        <!-- Logotipos Oficiales: Sociedad Para Todos & DISNNET Agencia de Prensa -->
-        <div class="hidden md:flex items-center gap-3 bg-slate-50 px-3 py-1.5 rounded-xl border border-slate-200/80">
-          <img
-            src="/images/logo-sociedad-para-todos.jpg"
-            alt="Logo oficial de Sociedad Para Todos"
-            class="h-9 lg:h-10 w-auto object-contain rounded bg-white px-1.5 py-0.5 shadow-2xs"
-          />
-          <span class="h-6 w-px bg-slate-200" aria-hidden="true"></span>
-          <div class="flex items-center gap-2 pr-1">
-            <!-- Icono Red DISNNET fiel a la gráfica -->
-            <div class="w-8 h-8 rounded-full bg-gradient-to-br from-navy-700 to-navy-950 flex items-center justify-center text-white shadow-2xs border border-navy-600">
-              <svg class="w-4 h-4 text-sky-300" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z" />
-              </svg>
-            </div>
-            <div class="leading-none">
-              <span class="block font-sans font-black text-xs tracking-wider text-navy-900">
-                DIS<span class="text-sky-600">N</span>NET
-              </span>
-              <span class="block text-[9px] font-bold uppercase tracking-widest text-slate-500 mt-0.5">
-                Agencia de Prensa
-              </span>
-            </div>
-          </div>
+    <div class="flex items-center justify-between h-20 gap-6">
+      <!-- Área Exclusiva del Logotipo Principal (Izquierda) -->
+      <a href="#inicio" class="flex items-center gap-3.5 group focus:outline-none shrink-0">
+        <div class="w-11 h-11 rounded-xl bg-navy-900 flex items-center justify-center text-gold-500 shadow-sm border border-gold-500/40 group-hover:bg-navy-800 transition-colors">
+          <svg class="w-6 h-6" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path
+              d="M16 4L18.8 13.2L28 16L18.8 18.8L16 28L13.2 18.8L4 16L13.2 13.2L16 4Z"
+              fill="#F39200"
+            />
+            <path
+              d="M20 14C25 11.5 30.5 11.8 34 15"
+              stroke="#FAA828"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+          </svg>
         </div>
-      </div>
+        <div class="flex flex-col">
+          <span class="font-display font-extrabold text-navy-900 text-lg sm:text-xl tracking-tight leading-none">
+            La Constelación Ética
+          </span>
+          <span class="text-[11px] text-slate-500 font-semibold uppercase tracking-widest mt-1">
+            Galardón Javier Darío Restrepo 2026
+          </span>
+        </div>
+      </a>
 
-      <!-- Navegación de Escritorio -->
-      <nav aria-label="Navegación principal" class="hidden xl:flex items-center gap-5">
+      <!-- Enlaces de Navegación Centrales con Espaciado Cómodo -->
+      <nav aria-label="Navegación principal" class="hidden lg:flex items-center gap-7 xl:gap-8">
         {
           navItems.map((item) => (
             <a
               href={item.href}
-              class="text-xs lg:text-sm font-semibold text-slate-700 hover:text-navy-900 relative py-2 transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-gold-500 hover:after:w-full after:transition-all whitespace-nowrap"
+              class="text-sm font-semibold text-slate-700 hover:text-navy-900 relative py-2 transition-colors after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-gold-500 hover:after:w-full after:transition-all whitespace-nowrap"
             >
               {item.label}
             </a>
@@ -114,11 +73,11 @@ const navItems = [
         }
       </nav>
 
-      <!-- Botón de Acción Institucional -->
-      <div class="hidden sm:flex items-center gap-3 shrink-0">
+      <!-- Botón Destacado a la Derecha -->
+      <div class="hidden sm:flex items-center shrink-0">
         <a
           href="#aliados"
-          class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-lg shadow-sm border border-navy-700 transition-all hover:shadow-md"
+          class="inline-flex items-center gap-2 bg-navy-900 hover:bg-navy-800 text-white font-bold text-xs sm:text-sm px-5 py-2.5 rounded-xl shadow-sm border border-gold-500/40 transition-all hover:shadow-md"
         >
           <svg class="w-4 h-4 text-gold-400" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
@@ -128,7 +87,7 @@ const navItems = [
       </div>
 
       <!-- Botón Menú Móvil -->
-      <div class="flex xl:hidden items-center">
+      <div class="flex lg:hidden items-center">
         <button
           id="mobile-menu-btn"
           type="button"
@@ -149,22 +108,8 @@ const navItems = [
   </div>
 
   <!-- Menú Desplegable Móvil -->
-  <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-slate-200 shadow-xl">
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-200 shadow-xl">
     <div class="max-w-7xl mx-auto px-4 pt-3 pb-6 space-y-1.5">
-      <!-- Logos en móvil -->
-      <div class="flex items-center justify-between gap-3 py-2.5 px-3 mb-2 bg-slate-50 rounded-xl border border-slate-200">
-        <img
-          src="/images/logo-sociedad-para-todos.jpg"
-          alt="Logo Sociedad Para Todos"
-          class="h-9 w-auto object-contain rounded bg-white px-1.5 py-0.5"
-        />
-        <img
-          src="/images/logo-concurso-sociedad-para-todos.png"
-          alt="Concurso de Periodismo y Comunicación Sociedad Para Todos"
-          class="h-9 w-auto object-contain rounded bg-white px-1.5 py-0.5"
-        />
-      </div>
-
       {
         navItems.map((item) => (
           <a
@@ -175,15 +120,15 @@ const navItems = [
           </a>
         ))
       }
-      <div class="pt-3 flex flex-col gap-2">
+      <div class="pt-3">
         <a
           href="#aliados"
-          class="mobile-nav-link w-full inline-flex items-center justify-center gap-2 bg-navy-900 text-white font-semibold text-sm px-4 py-3 rounded-lg shadow text-center"
+          class="mobile-nav-link w-full inline-flex items-center justify-center gap-2 bg-navy-900 text-white font-bold text-sm px-4 py-3 rounded-xl shadow text-center"
         >
           <svg class="w-4 h-4 text-gold-400" viewBox="0 0 24 24" fill="currentColor">
             <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
           </svg>
-          <span>Participar en el Galardón 2026</span>
+          <span>Postular / Participar</span>
         </a>
       </div>
     </div>
