@@ -1,0 +1,136 @@
+---
+const pillars = [
+  {
+    number: '01',
+    title: 'Por la ética de informar.',
+    subtitle: 'Rigor, veracidad e independencia moral',
+    description:
+      'El ejercicio periodístico exige un compromiso irrenunciable con la verdad verificada. Informar con ética implica contrastar cada fuente, rechazar el sensacionalismo y mantener la independencia frente a cualquier presión política, económica o mediática.',
+    principle: 'La verdad como deber ético innegociable',
+    iconType: 'pen',
+  },
+  {
+    number: '02',
+    title: 'Por la accesibilidad de comprender.',
+    subtitle: 'Claridad narrativa y servicio pedagógico',
+    description:
+      'Una información rigurosa solo cumple su función social cuando es comprensible para todas las personas. Este pilar honra el periodismo que traduce la complejidad en relatos claros, contextualizados y cercanos a las realidades ciudadanas.',
+    principle: 'El lenguaje claro como puente democrático',
+    iconType: 'community',
+  },
+  {
+    number: '03',
+    title: 'Por el derecho ciudadano a saber.',
+    subtitle: 'Democracia, transparencia y bien público',
+    description:
+      'La información no pertenece a los medios ni a los gobernantes: es un bien público y un derecho fundamental de la sociedad. Reconocemos a quienes investigan e iluminan lo oculto para fortalecer la participación libre y consciente de la ciudadanía.',
+    principle: 'El ciudadano como centro y razón del oficio',
+    iconType: 'book',
+  },
+];
+---
+
+<section id="pilares" class="py-20 lg:py-28 bg-white border-b border-slate-200 scroll-mt-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Encabezado de Sección -->
+    <div class="text-center max-w-3xl mx-auto mb-16">
+      <div class="inline-flex items-center gap-2 bg-navy-900/5 border border-navy-900/15 text-navy-900 px-3.5 py-1 rounded-full text-xs font-extrabold uppercase tracking-widest">
+        <span class="w-2 h-2 rounded-full bg-gold-500"></span>
+        Integridad Periodística • Galardón 2026
+      </div>
+
+      <h2 class="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-navy-900 tracking-tight">
+        Los Tres Pilares del Galardón
+      </h2>
+
+      <div class="w-24 h-1 bg-gold-500 mx-auto mt-5 rounded-full"></div>
+
+      <p class="mt-5 text-slate-600 text-base sm:text-lg font-serif leading-relaxed">
+        Inspirados en la cátedra ética del maestro <strong class="text-navy-900">Javier Darío Restrepo</strong>, estos tres fundamentos constituyen la brújula de evaluación de <strong class="text-navy-900">La Constelación Ética</strong>.
+      </p>
+    </div>
+
+    <!-- Tarjetas Visuales de los Tres Pilares -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      {
+        pillars.map((pillar) => (
+          <article class="group relative bg-slate-50 hover:bg-white rounded-2xl p-8 sm:p-9 border border-slate-200/90 hover:border-gold-500/60 shadow-sm hover:shadow-editorial transition-all duration-300 flex flex-col justify-between overflow-hidden">
+            <!-- Borde superior de acento en cada tarjeta -->
+            <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-r from-navy-900 via-navy-700 to-gold-500" />
+
+            <div>
+              <!-- Cabecera de tarjeta: Icono circular azul marino (como en la gráfica oficial) + Número -->
+              <div class="flex items-center justify-between mb-7">
+                <div class="w-16 h-16 rounded-full bg-navy-900 text-white group-hover:bg-gold-500 group-hover:text-navy-950 flex items-center justify-center shadow-md ring-4 ring-gold-500/20 transition-colors duration-300">
+                  {pillar.iconType === 'pen' && (
+                    /* Icono Pluma Estilográfica fiel a la gráfica oficial */
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M19.07 4.93L17.66 3.52C16.88 2.74 15.61 2.74 14.83 3.52L11.29 7.06L4 14.35V20H9.65L16.94 12.71L20.48 9.17C21.26 8.39 21.26 7.12 20.48 6.34L19.07 4.93ZM8.83 18H6V15.17L12.71 8.47L15.54 11.3L8.83 18ZM16.95 9.89L14.12 7.06L16.24 4.94L19.07 7.77L16.95 9.89Z" />
+                    </svg>
+                  )}
+                  {pillar.iconType === 'community' && (
+                    /* Icono Ciudadanía / Comunidad fiel a la gráfica oficial */
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M16 11C17.66 11 18.99 9.66 18.99 8C18.99 6.34 17.66 5 16 5C14.34 5 13 6.34 13 8C13 9.66 14.34 11 16 11ZM8 11C9.66 11 10.99 9.66 10.99 8C10.99 6.34 9.66 5 8 5C6.34 5 5 6.34 5 8C5 9.66 6.34 11 8 11ZM8 13C5.67 13 1 14.17 1 16.5V19H15V16.5C15 14.17 10.33 13 8 13ZM16 13C15.71 13 15.38 13.02 15.03 13.05C16.19 13.89 17 15.02 17 16.5V19H23V16.5C23 14.17 18.33 13 16 13Z" />
+                    </svg>
+                  )}
+                  {pillar.iconType === 'book' && (
+                    /* Icono Libro Abierto fiel a la gráfica oficial */
+                    <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M21 5C19.89 4.65 18.67 4.5 17.5 4.5C15.55 4.5 13.45 4.9 12 6C10.55 4.9 8.45 4.5 6.5 4.5C4.55 4.5 2.45 4.9 1 6V20.65C1 20.9 1.25 21.15 1.5 21.15C1.6 21.15 1.65 21.1 1.75 21.1C3.1 20.45 5.05 20 6.5 20C8.45 20 10.55 20.4 12 21.5C13.35 20.65 15.8 20 17.5 20C19.15 20 20.85 20.3 22.25 21.05C22.35 21.1 22.4 21.1 22.5 21.1C22.75 21.1 23 20.85 23 20.6V6C22.4 5.55 21.75 5.25 21 5ZM21 18.5C19.9 18.15 18.7 18 17.5 18C15.8 18 13.35 18.65 12 19.5V8C13.35 7.15 15.8 6.5 17.5 6.5C18.7 6.5 19.9 6.65 21 7V18.5Z" />
+                    </svg>
+                  )}
+                </div>
+
+                <span class="font-display text-3xl font-extrabold text-slate-200 group-hover:text-gold-500/40 transition-colors">
+                  {pillar.number}
+                </span>
+              </div>
+
+              <!-- Título oficial exacto de la gráfica -->
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-navy-900 leading-snug mb-2 group-hover:text-navy-800">
+                {pillar.title}
+              </h3>
+
+              <p class="text-xs font-extrabold uppercase tracking-wider text-gold-600 mb-4">
+                {pillar.subtitle}
+              </p>
+
+              <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+                {pillar.description}
+              </p>
+            </div>
+
+            <!-- Pie de tarjeta con máxima ética -->
+            <div class="mt-7 pt-4 border-t border-slate-200/80 flex items-center gap-2 text-xs font-semibold text-navy-900">
+              <svg class="w-4 h-4 text-gold-500 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2L14.4 9.6L22 12L14.4 14.4L12 22L9.6 14.4L2 12L9.6 9.6L12 2Z" />
+              </svg>
+              <span>{pillar.principle}</span>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+
+    <!-- Banner Tipográfico Central del Lema Oficial (Inspirado en la franja azul inferior de la gráfica) -->
+    <div class="mt-16 brush-banner rounded-2xl p-8 sm:p-10 lg:p-12 text-center text-white shadow-editorial border border-navy-700 relative overflow-hidden">
+      <div class="absolute -right-12 -top-12 w-48 h-48 rounded-full bg-gold-500/10 blur-2xl pointer-events-none"></div>
+      <div class="absolute -left-12 -bottom-12 w-48 h-48 rounded-full bg-gold-500/10 blur-2xl pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-4xl mx-auto space-y-3">
+        <p class="text-xs sm:text-sm font-extrabold uppercase tracking-[0.25em] text-slate-300">
+          Por información periodística de calidad
+        </p>
+        <p class="font-display text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight">
+          EL LEGADO SE VIVE, <span class="text-gold-400 italic">Y SE CULTIVA.</span>
+        </p>
+        <div class="pt-3 flex items-center justify-center gap-4 text-xs uppercase tracking-[0.2em] text-slate-300 font-semibold">
+          <span class="w-10 sm:w-16 h-px bg-gold-500/60"></span>
+          <span>Sociedad Para Todos • DISNNET — Prensa Social</span>
+          <span class="w-10 sm:w-16 h-px bg-gold-500/60"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

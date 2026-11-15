@@ -1,0 +1,25 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import HeroBanner from '../components/HeroBanner.astro';
+import PillarsSection from '../components/PillarsSection.astro';
+import GallerySection from '../components/GallerySection.astro';
+import LegacySection from '../components/LegacySection.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Galardón de Periodismo Javier Darío Restrepo 2026 | La Constelación Ética — 3 de Diciembre"
+  description="Portal oficial del Galardón de Periodismo Javier Darío Restrepo 2026 - La Constelación Ética (3 de diciembre). Por información periodística de calidad: El legado se vive, y se cultiva. Sociedad Para Todos & DISNNET Agencia de Prensa."
+>
+  <Header />
+
+  <main class="flex-1">
+    <HeroBanner />
+    <PillarsSection />
+    <GallerySection />
+    <LegacySection />
+  </main>
+
+  <Footer />
+</Layout>

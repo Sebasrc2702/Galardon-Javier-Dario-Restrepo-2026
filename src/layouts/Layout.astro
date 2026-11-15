@@ -1,0 +1,62 @@
+---
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'Galardón de Periodismo Javier Darío Restrepo 2026 | La Constelación Ética — 3 de Diciembre',
+  description = 'Portal institucional y periodístico del Galardón de Periodismo Javier Darío Restrepo 2026 - La Constelación Ética (3 de diciembre). Por información periodística de calidad: El legado se vive, y se cultiva. Sociedad Para Todos & DISNNET Agencia de Prensa.',
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Sociedad Para Todos & DISNNET Agencia de Prensa — Prensa Social" />
+
+    <!-- Open Graph / Social Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="/images/galardon-javier-dario-restrepo-2026.jpg" />
+
+    <!-- Favicon SVG (Estrella de La Constelación Ética) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1D3B'/%3E%3Cpath d='M32 8L37.5 26.5L56 32L37.5 37.5L32 56L26.5 37.5L8 32L26.5 26.5L32 8Z' fill='%23F39200'/%3E%3C/svg%3E"
+    />
+
+    <!-- Google Fonts: Tipografía Editorial y Periodística -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-gold-500 selection:text-navy-950 min-h-screen flex flex-col">
+    <slot />
+
+    <style is:global>
+      .constellation-bg {
+        background-color: #0a1d3b;
+        background-image:
+          radial-gradient(circle at 18% 22%, rgba(243, 146, 0, 0.14) 0%, transparent 40%),
+          radial-gradient(circle at 85% 75%, rgba(35, 81, 145, 0.35) 0%, transparent 45%),
+          radial-gradient(rgba(250, 168, 40, 0.18) 1px, transparent 1px);
+        background-size: 100% 100%, 100% 100%, 28px 28px;
+      }
+
+      .brush-banner {
+        position: relative;
+        background: linear-gradient(135deg, #0a1d3b 0%, #102c57 60%, #0d2347 100%);
+      }
+    </style>
+  </body>
+</html>

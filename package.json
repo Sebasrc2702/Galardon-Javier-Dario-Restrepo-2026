@@ -1,0 +1,18 @@
+{
+  "name": "galardon-javier-dario-restrepo-2026",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Sitio web oficial del Galardón de Periodismo Javier Darío Restrepo 2026 - La Constelación Ética (3 de diciembre) | DISNNET Agencia de Prensa",
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/tailwind": "^5.1.2",
+    "astro": "^4.16.18",
+    "tailwindcss": "^3.4.17"
+  }
+}
