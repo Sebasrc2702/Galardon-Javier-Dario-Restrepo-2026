@@ -1,4 +1,12 @@
 ---
+const whatsappNumber = '573175155141';
+const postularWhatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+  'Hola, quiero solicitar información para postular una trayectoria periodística en el marco del homenaje al maestro Javier Darío Restrepo (3 de diciembre) con Sociedad Para Todos y DISNNET Agencia de Prensa.'
+)}`;
+const aliadoWhatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
+  'Hola, quiero solicitar información para vincular a mi organización como Aliado o Patrocinador en el marco del homenaje al maestro Javier Darío Restrepo (3 de diciembre) con Sociedad Para Todos y DISNNET Agencia de Prensa.'
+)}`;
+
 const foundationalWords = [
   {
     word: 'Información',
@@ -342,9 +350,10 @@ const allies = [
         </div>
 
         <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3.5 justify-center">
-          <button
-            type="button"
-            data-open-modal="postulacion"
+          <a
+            href={postularWhatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             class="w-full inline-flex items-center justify-center gap-2.5 bg-gold-500 hover:bg-gold-400 text-navy-950 font-extrabold text-sm px-7 py-4 rounded-xl shadow-gold-glow transition"
           >
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -356,11 +365,12 @@ const allies = [
               />
             </svg>
             <span>Postular Trayectoria Periodística</span>
-          </button>
+          </a>
 
-          <button
-            type="button"
-            data-open-modal="aliado"
+          <a
+            href={aliadoWhatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             class="w-full inline-flex items-center justify-center gap-2.5 bg-white/10 hover:bg-white/20 text-white font-semibold text-sm px-7 py-3.5 rounded-xl border border-white/25 transition"
           >
             <svg class="w-5 h-5 text-gold-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -372,7 +382,7 @@ const allies = [
               />
             </svg>
             <span>Vincularse como Aliado / Patrocinador</span>
-          </button>
+          </a>
         </div>
       </div>
     </div>

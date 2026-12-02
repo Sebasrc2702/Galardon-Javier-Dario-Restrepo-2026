@@ -5,33 +5,14 @@
   <!-- BANNER OFICIAL FULL-WIDTH FLUIDO: Cero bordes laterales, cero barras vacías, 100% responsivo -->
   <div id="afiche-oficial" class="relative w-full">
     <img
-      src="/images/galardon-javier-dario-restrepo-2026.jpg"
+      src="/images/galardon-javier-dario-restrepo-2026.jpg?v=2"
       alt="Banner Oficial: Día Javier Darío Restrepo - 3 de Diciembre. La Constelación Ética: Galardón de Periodismo Javier Darío Restrepo 2026. Integridad Periodística: Reconocimiento a una trayectoria periodística responsable, íntegra y ética. Por la ética de informar, por la accesibilidad de comprender, por el derecho ciudadano a saber. Por información periodística de calidad: El legado se vive, y se cultiva. DISNNET Agencia de Prensa - Prensa Social."
       width="1920"
       height="1080"
       loading="eager"
       fetchpriority="high"
-      id="hero-official-img"
-      class="w-full h-auto block select-none cursor-zoom-in"
+      class="w-full h-auto block select-none"
     />
-
-    <!-- Botón sutil flotante para ver a máxima resolución (Lightbox) -->
-    <button
-      id="open-lightbox-btn"
-      type="button"
-      class="absolute bottom-3 right-3 sm:bottom-6 sm:right-6 inline-flex items-center gap-2 bg-navy-950/85 hover:bg-navy-900 text-gold-400 hover:text-gold-300 backdrop-blur-md text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl border border-gold-500/40 shadow-lg transition focus:outline-none"
-    >
-      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-width="2"
-          d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"
-        />
-      </svg>
-      <span class="hidden sm:inline">Ampliar gráfica oficial</span>
-      <span class="sm:hidden">Ampliar</span>
-    </button>
   </div>
 
   <!-- FRANJA EDITORIAL DE TRANSICIÓN ARMÓNICA CON EL RESTO DEL PORTAL -->
@@ -76,63 +57,4 @@
       </div>
     </div>
   </div>
-
-  <!-- Modal Lightbox para Inspeccionar la Gráfica Oficial a Máxima Resolución -->
-  <div
-    id="official-image-lightbox"
-    class="fixed inset-0 z-50 hidden bg-navy-950/95 backdrop-blur-md flex items-center justify-center p-2 sm:p-6"
-    role="dialog"
-    aria-modal="true"
-    aria-label="Vista a máxima resolución de la gráfica oficial del Galardón"
-  >
-    <div class="relative max-w-7xl w-full flex flex-col items-center">
-      <div class="w-full flex justify-between items-center mb-3 text-white px-2">
-        <span class="text-xs sm:text-sm font-serif italic text-gold-400">
-          La Constelación Ética — Galardón de Periodismo Javier Darío Restrepo 2026 («El legado se vive, y se cultiva.»)
-        </span>
-        <button
-          id="close-lightbox-btn"
-          type="button"
-          class="inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white text-xs font-bold uppercase tracking-wider px-4 py-2 rounded-lg border border-white/20 transition"
-        >
-          <span>Cerrar</span>
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-          </svg>
-        </button>
-      </div>
-      <img
-        src="/images/galardon-javier-dario-restrepo-2026.jpg"
-        alt="Gráfica Oficial del Galardón de Periodismo Javier Darío Restrepo 2026 a máxima resolución"
-        class="w-full max-h-[88vh] object-contain rounded-xl border border-gold-500/40 shadow-2xl"
-      />
-    </div>
-  </div>
 </section>
-
-<script>
-  const openBtn = document.getElementById('open-lightbox-btn');
-  const heroImg = document.getElementById('hero-official-img');
-  const closeBtn = document.getElementById('close-lightbox-btn');
-  const lightbox = document.getElementById('official-image-lightbox');
-
-  function openLightbox() {
-    lightbox?.classList.remove('hidden');
-  }
-
-  function closeLightbox() {
-    lightbox?.classList.add('hidden');
-  }
-
-  openBtn?.addEventListener('click', openLightbox);
-  heroImg?.addEventListener('click', openLightbox);
-  closeBtn?.addEventListener('click', closeLightbox);
-  lightbox?.addEventListener('click', (e) => {
-    if (e.target === lightbox) closeLightbox();
-  });
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && lightbox && !lightbox.classList.contains('hidden')) {
-      closeLightbox();
-    }
-  });
-</script>
